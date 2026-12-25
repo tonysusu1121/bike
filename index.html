@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>大台北單車集合點 天氣與即時影像</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%230b7a5c%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%224.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2217%22%20cy%3D%2241%22%20r%3D%2210.5%22%2F%3E%3Ccircle%20cx%3D%2247%22%20cy%3D%2241%22%20r%3D%2210.5%22%2F%3E%3Cpath%20d%3D%22M17%2041%2025%2024H42L31%2041ZM25%2024%2031%2041M47%2041%2040%2017H46M21%2018H29M23%2018%2025%2024%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+<meta name="theme-color" content="#0b7a5c">
 <style>/* required styles */
 
 .leaflet-pane,
@@ -746,16 +748,20 @@ const P=[
  ['小油坑',25.1757,121.5470,63,[TP('413','湖山路／陽金公路'),TP('281','竹子湖派出所前')],[YMS]],
  ['文化大學',25.1366,121.5395,63,[TP('373','格致路／凱旋路'),TP('282','仰德大道二段2巷口')],[YMS]],
  ['冷水坑',25.1662,121.5627,63,[TP('413','湖山路／陽金公路'),TP('281','竹子湖派出所前')],[YMS]],
- ['捷運頂埔站',24.9593,121.4194,65,[NT(4,'C000011','中央路／大安路(土城交流道)'),NT(3,'C000415','土城中央路／大安路口'),TH('03','T65-11K+563','台65線 11K+563')],[]],
+ ['捷運頂埔站',24.9604,121.4204,65,[NT(5,'C000665','中央路4段(頂埔站)'),NT(4,'C000653','中央路4段／三民路'),NT(4,'C000011','中央路／大安路(土城交流道)'),TH('03','T65-11K+563','台65線 11K+563')],[]],
  ['三峽 台3線',24.9210,121.3800,65,[NT(4,'C000286','台3線／台7乙'),NT(3,'C000216','介壽路二段(台3)／龍埔路'),NT(4,'C000016','介壽路／中正路'),TH('02','T3-19K+950','台3線 19K+950 橫溪')],[]],
  ['大溪',24.8838,121.2870,68,[TH('03','T7-0K+100','台7線 0K+100'),TH('03','T7-1K+100','台7線 1K+100'),TH('02','T3-36K+830','台3線 36K+830'),TH('02','T4-26K+500','台4線 26K+500')],[]],
  ['石門水庫',24.8125,121.2470,68,[TH('02','T4-37K+480','台4線 37K+480'),TH('02','T3B-10K+000','台3乙線 10K+000'),TH('02','T4-34K+350','台4線 34K+350')],[]],
  ['凌雲路（五股）',25.0960,121.4470,65,[NT(4,'C000285','成泰路／新五路'),TH('08','T64-8K+814','台64線 8K+814'),TH('08','T64-8K+220','台64線 8K+220')],[]],
  ['觀音山遊客中心',25.1186,121.4310,65,[NT(2,'C000503','凌雲路3段(台64觀音山交流道)'),NT(4,'C000252','關渡大橋八里端'),TH('08','T64-6K+401','台64線 6K+401')],[]],
+ ['八里渡船頭（台15線）',25.1583,121.4343,65,[NT(5,'C000505','龍米路2段(台15)／渡船頭街'),NT(6,'C000504','龍米路2段(台15)／觀海大道'),TH('01','T15-3K+950','台15線 3K+950')],[]],
+ ['廖添丁廟（八里）',25.1436,121.3966,65,[NT(3,'C000193','中華路／商港路口'),TH('01','T15-10K+000','台15線 10K+000'),TH('02','T15-9K+650','台15線 9K+650'),NT(4,'C000192','臨港路／商港路口')],[]],
+ ['竹圍漁港（台15線）',25.1175,121.2420,68,[TH('01','T15-25K+150','台15線 25K+150'),TH('01','T15-23K+000','台15線 23K+000'),TH('08','T61-22K+600','台61線 22K+600')],[]],
+ ['永安漁港（台15線）',24.9891,121.0126,68,[TH('01','T15-54K+150','台15線 54K+150 永安'),TH('02','T61-48K+730','台61線 48K+730'),TH('08','T61-48K+850','台61線 48K+850')],[]],
  ['大稻埕',25.0566,121.5085,63,[TP('286','民生西路／延平北路口'),TP('039','環河北路／民生西路')],[]],
  ['大佳河濱公園',25.0727,121.5338,63,[TP('240','濱江街 大佳國小'),TP('238','濱江街／大直橋路口')],[]],
  ['動物園（捷運站）',24.9983,121.5794,63,[TP('430','木柵路二段／秀明路一段'),TP('255','木柵路／秀明路'),TP('416','木柵路4段／萬芳路')],[]],
- ['平溪',25.0254,121.7392,65,[],[]],
+ ['深坑（老街）',25.0017,121.6148,65,[NT(3,'C000647','平埔街／平埔街5巷(老街旁)'),NT(3,'C000648','北深路1段(深美橋)'),NT(3,'C000157','新光路二段／文山路三段'),NT(3,'C000158','石碇 文山路一段／國五匝道口')],[]],
  ['十分',25.0412,121.7754,65,[TH('01','T2C-9K+500-1','台2丙線 9K+500（十分附近）'),TH('01','T2C-11K+230(S)','台2丙線 11K+230')],[]],
  ['南港',25.0531,121.6070,63,[TP('216','南港路／經貿一路'),TP('217','南港路／興中路')],[]],
 ];
@@ -764,7 +770,7 @@ const WC={0:'晴',1:'大致晴',2:'多雲',3:'陰',45:'霧',48:'霧',51:'毛毛�
 const DIR=d=>['北','東北','東','東南','南','西南','西','西北'][Math.round(d/45)%8];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let W=null,sel=0,markers=[];
-try{const s=+localStorage.getItem('bikeSel');if(s>=0&&s<P.length)sel=s}catch(e){}
+try{const s=P.findIndex(p=>p[0]===localStorage.getItem('bikeSel'));if(s>=0)sel=s}catch(e){}
 
 const map=L.map('map').setView([25.03,121.52],10);
 const BASES=[
@@ -786,7 +792,7 @@ L.control.layers(layers,null,{position:'topright'}).addTo(map);
 map.on('baselayerchange',e=>{try{localStorage.setItem('bikeBase',e.name)}catch(x){}});
 
 const pick=document.getElementById('pick');
-pick.innerHTML=P.map((p,i)=>`<option value="${i}">${esc(p[0])}</option>`).join('');
+pick.innerHTML=[63,65,68].map(c=>`<optgroup label="${CITY[c]}">${P.map((p,i)=>p[3]===c?`<option value="${i}">${esc(p[0])}</option>`:'').join('')}</optgroup>`).join('');
 function startIdx(times){const now=Date.now();const k=times.findIndex(t=>new Date(t+':00+08:00').getTime()>now-3600e3);return k<0?0:k}
 function risk(i){
   if(!W)return '#888';
@@ -803,7 +809,7 @@ function drawMarkers(){
 }
 function choose(i,fly){
   sel=i;pick.value=i;
-  try{localStorage.setItem('bikeSel',i)}catch(e){}
+  try{localStorage.setItem('bikeSel',P[i][0])}catch(e){}
   drawMarkers();if(fly)map.flyTo([P[i][1],P[i][2]],13);render();
 }
 const SRC={t:'臺北市交工處',n:'新北市交通局',h:'公路局'};
@@ -843,7 +849,7 @@ function render(){
       <h3>未來 12 小時</h3><div class="hours">${hrs}</div>
       <h3>未來 3 天</h3><table>${days}</table>`;
   }
-  const cams=p[4].length?`<div class="cams">${p[4].map(camHTML).join('')}</div>`:'<p style="color:var(--mute);font-size:14px">平溪附近 7 公里內沒有政府公開的道路攝影機，可參考「十分」的台2丙線影像。</p>';
+  const cams=p[4].length?`<div class="cams">${p[4].map(camHTML).join('')}</div>`:'<p style="color:var(--mute);font-size:14px">這個地點附近沒有政府公開的道路攝影機。</p>';
   const links=p[5].map(l=>`<a href="${l[1]}" target="_blank" rel="noopener">${esc(l[0])}<span>${esc(l[2])}</span></a>`).join('');
   const ext=`<a href="https://www.cwa.gov.tw/V8/C/W/County/County.html?CID=${p[3]}" target="_blank" rel="noopener">中央氣象署 ${CITY[p[3]]}預報<span>鄉鎮預報、特報</span></a>
     <a href="https://www.cwa.gov.tw/V8/C/W/OBS_Radar.html" target="_blank" rel="noopener">中央氣象署 雷達回波<span>看雨帶移動</span></a>
